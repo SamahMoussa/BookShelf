@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/BookShelf/static/css/main.666827a7.css",
+    "main.js": "/BookShelf/static/js/main.6fcb768b.js",
+    "static/media/TheAlchemist.jpg": "/BookShelf/static/media/TheAlchemist.26143052141e56235bf3.jpg",
+    "static/media/PrideandPrejudice.jpg": "/BookShelf/static/media/PrideandPrejudice.0c9a9b6016c23444c8c4.jpg",
+    "static/media/ThePowerofHabit.jpg": "/BookShelf/static/media/ThePowerofHabit.5f33d22bbe2eff6e80b1.jpg",
+    "static/media/TheCatcherintheRye.jpg": "/BookShelf/static/media/TheCatcherintheRye.5593aa404134ff050955.jpg",
+    "static/media/Hijra.jpg": "/BookShelf/static/media/Hijra.7b3baeeea02c729e9970.jpg",
+    "static/media/ToKillaMockingbird.jpg": "/BookShelf/static/media/ToKillaMockingbird.65b16fee24af6088a8f6.jpg",
+    "static/media/logo.png": "/BookShelf/static/media/logo.fbfbeaa3de76cd535251.png",
+    "static/media/RichDadPoorDad.jpg": "/BookShelf/static/media/RichDadPoorDad.a4a1cc5c1c4177780a2a.jpg",
+    "static/media/HarryPotterandtheSorcerersStone.jpg": "/BookShelf/static/media/HarryPotterandtheSorcerersStone.d10e7e665dffb8294e94.jpg",
+    "static/media/RejalFiAlshams.jpg": "/BookShelf/static/media/RejalFiAlshams.037d7af24e2cb88746fc.jpg",
+    "static/media/1984.jpg": "/BookShelf/static/media/1984.d97af5f3be97cd0cf41c.jpg",
+    "static/media/TheKiteRunner.jpg": "/BookShelf/static/media/TheKiteRunner.03d08ab8a1500d93e7e7.jpg",
+    "static/media/Dune.jpg": "/BookShelf/static/media/Dune.72d09579403dca0fa493.jpg",
+    "static/media/TheGirlontheTrain.jpg": "/BookShelf/static/media/TheGirlontheTrain.c2d847efca2325bbf932.jpg",
+    "static/media/LaThzan.jpg": "/BookShelf/static/media/LaThzan.c7327485af9953089d64.jpg",
+    "static/media/AtomicHabits.jpg": "/BookShelf/static/media/AtomicHabits.ba1940c33554c1ae358a.jpg",
+    "static/media/AlKhemyaee.jpg": "/BookShelf/static/media/AlKhemyaee.98228bd6c8bb1ef03d42.jpg",
+    "static/media/TheHobbit.jpg": "/BookShelf/static/media/TheHobbit.b17ac4113df06dd0c6c6.jpg",
+    "static/media/Rihlati.jpg": "/BookShelf/static/media/Rihlati.0a90bc372c040a777703.jpg",
+    "static/media/TheGreatGatsby.jpg": "/BookShelf/static/media/TheGreatGatsby.67b1b4a4a918c0dd6436.jpg",
+    "index.html": "/BookShelf/index.html",
+    "main.666827a7.css.map": "/BookShelf/static/css/main.666827a7.css.map",
+    "main.6fcb768b.js.map": "/BookShelf/static/js/main.6fcb768b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.666827a7.css",
+    "static/js/main.6fcb768b.js"
+  ]
+}
