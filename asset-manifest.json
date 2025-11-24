@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/BookShelf/static/css/main.666827a7.css",
-    "main.js": "/BookShelf/static/js/main.6fcb768b.js",
+    "main.js": "/BookShelf/static/js/main.6a43a6a6.js",
     "static/media/TheAlchemist.jpg": "/BookShelf/static/media/TheAlchemist.26143052141e56235bf3.jpg",
     "static/media/PrideandPrejudice.jpg": "/BookShelf/static/media/PrideandPrejudice.0c9a9b6016c23444c8c4.jpg",
     "static/media/ThePowerofHabit.jpg": "/BookShelf/static/media/ThePowerofHabit.5f33d22bbe2eff6e80b1.jpg",
@@ -24,10 +24,10 @@
     "static/media/TheGreatGatsby.jpg": "/BookShelf/static/media/TheGreatGatsby.67b1b4a4a918c0dd6436.jpg",
     "index.html": "/BookShelf/index.html",
     "main.666827a7.css.map": "/BookShelf/static/css/main.666827a7.css.map",
-    "main.6fcb768b.js.map": "/BookShelf/static/js/main.6fcb768b.js.map"
+    "main.6a43a6a6.js.map": "/BookShelf/static/js/main.6a43a6a6.js.map"
   },
   "entrypoints": [
     "static/css/main.666827a7.css",
-    "static/js/main.6fcb768b.js"
+    "static/js/main.6a43a6a6.js"
   ]
 }
